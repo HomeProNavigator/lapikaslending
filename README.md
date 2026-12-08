@@ -31,7 +31,7 @@ Add your domain in Netlify → Domain settings.
 
 ## Updating the Site
 - Edit `index.html` directly
-- Commit and push — Netlify auto-deploys
+- Commit and push. Netlify auto-deploys
 - For bigger changes, we can migrate to Next.js + Contentlayer for a proper blog
 
 ## Future Roadmap
