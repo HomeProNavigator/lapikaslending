@@ -1,0 +1,181 @@
+/* Mobile / touch optimization for Modern Lending (Derek Lapikas) */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+body.nav-open {
+  overflow: hidden;
+  touch-action: none;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Prevent iOS auto-zoom on form focus */
+input,
+select,
+textarea {
+  font-size: 16px !important;
+}
+
+#mobile-menu-btn {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#mobile-menu a,
+#mobile-menu button {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+#mobile-menu button {
+  justify-content: center;
+  text-align: center;
+}
+
+#mobile-menu {
+  max-height: calc(100dvh - 5rem);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Sticky nav safe areas */
+nav.sticky {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Scale down oversized Tailwind display type on phones */
+@media (max-width: 640px) {
+  .text-7xl {
+    font-size: 2.25rem !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.03em !important;
+  }
+
+  .text-6xl {
+    font-size: 2rem !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.03em !important;
+  }
+
+  .text-5xl {
+    font-size: 1.75rem !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .text-4xl {
+    font-size: 1.5rem !important;
+    line-height: 1.25 !important;
+  }
+
+  /* Navbar: keep brand usable on narrow screens */
+  nav .font-semibold.text-2xl {
+    font-size: 1.1rem !important;
+    line-height: 1.2;
+  }
+
+  nav .text-\[10px\] {
+    font-size: 8px !important;
+    line-height: 1.2;
+    max-width: 11rem;
+    white-space: normal;
+  }
+
+  nav .h-10 {
+    height: 2.25rem;
+  }
+
+  nav .max-w-7xl {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  /* Calculator result figures */
+  #monthlyPayment,
+  #maxHomePrice,
+  #monthlySavings,
+  #totalInterestSavings {
+    font-size: 2.25rem !important;
+    word-break: break-word;
+  }
+
+  /* Forms and grids */
+  .grid,
+  [class*="grid-cols-"] {
+    gap: 1rem;
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Disclosure / legal bands */
+  .text-xs,
+  .text-\[10px\],
+  .text-\[11px\] {
+    line-height: 1.45;
+  }
+
+  /* Full-width primary CTAs in heroes */
+  section .px-6.py-2\.5,
+  section .px-8.py-3,
+  section a.inline-flex,
+  section button.inline-flex {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-7xl,
+  .text-6xl {
+    font-size: 1.85rem !important;
+  }
+
+  .text-5xl {
+    font-size: 1.6rem !important;
+  }
+
+  nav .flex.items-center.gap-x-3 {
+    gap: 0.5rem;
+  }
+}
+
+/* Modal usability on small screens */
+#consultation-modal {
+  overscroll-behavior: contain;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+#consultation-modal > div {
+  margin: 1rem;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  width: calc(100% - 2rem);
+}
