@@ -2,22 +2,32 @@ User-agent: *
 Allow: /
 Disallow: /includes/
 
+User-agent: Googlebot
+Allow: /
+Disallow: /includes/
+
 User-agent: GPTBot
 Allow: /
+Disallow: /includes/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /includes/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /includes/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /includes/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /includes/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /includes/
 
 Sitemap: https://nevadahomelender.com/sitemap.xml
